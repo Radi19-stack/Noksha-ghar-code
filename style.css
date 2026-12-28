@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.container {
+    width: 90%;
+    max-width: 1280px;
+    margin: 0 auto;
+
+}
+
+body {
+    /* background-color: #191D22; */
+    font-family: 'Space Grotesk', sans-serif;
+    color: white;
+
+}
+
+.btn {
+    background-color: #C8A26A;
+    padding: 10px;
+    border-radius: 3px;
+    border: none;
+}
+
+
+.btn2 {
+    background-color: transparent;
+    padding: 10px;
+    border: none;
+    border: 1px solid #827e79;
+    color: white;
+}
+
+.bttn {
+    margin-top: 30px;
+    margin-bottom: 200px;
+    
+}
+
+header {
+    background: linear-gradient(to right, rgba(25, 29, 34, 0.88) 0%, rgba(25, 29, 34, 0.55) 45%, rgba(25, 29, 34, 0.15) 100%),
+        url(./images/banner-studio.jpg);
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+   
+   display: flex;
+   flex-direction: column;
+   background-repeat: no-repeat;
+}
+
+.banner {
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+
+}
+
+.banner-text h1 {
+    /* margin-top: 214px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-logo {
+    padding: 8px;
+    border: 2px solid #C8A26A;
+    border-radius: 5px;
+}
+
+.color {
+    color: #C8A26A;
+}
+
+.logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu ul li {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+
+
+}
+
+a {
+    text-decoration: none;
+    color: white;
+
+}
+
+.uul {
+    text-decoration: none;
+    display: flex;
+    gap: 18px;
+    list-style: none;
+}
+
+.navbar {
+   padding: 20px;
+    background-color: black;
+    /* width: 500%; */
+
+    color: white;
+}
+
+.banner {
+    color: white;
+    margin-top: 139px;
+    height: calc(100vh - 90px);
+    justify-content: start;
+    
+
+}
+
+.banner-text {
+    width: 65%;
+}
+
+.banner-text h1 {
+    font-size: 70.4px;
+}
+
+.header-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: black;
+  
+}
+
+.headerfootr li::marker {
+    color: #C8A26A;
+    font-size: 20px;
+}
+
+.headerfootrlst {
+    display: flex;
+    gap: 10px;
+}
+.main-headerftr{
+   
+    display: flex;
+    justify-content: space-between;
+}
+
+/* section 2 */
+
+.practice-section {
+ 
+}
