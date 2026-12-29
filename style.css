@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 .style2 {
     display: inline;
     font-family: 'Cormorant Garamond', serif;
@@ -13,7 +17,7 @@
     font-size: 1.05em;
 }
 
-.color{
+.color {
     color: #C8A26A;
 }
 
@@ -56,13 +60,12 @@ body {
 }
 
 header {
-    background: linear-gradient(
-     to right,
-     rgba(25, 29, 34, 0.88) 0%,
-     rgba(25, 29, 34, 0.55) 45%,
-     rgba(25, 29, 34, 0.15) 75%,
-     rgba(25, 29, 34, 0.15) 100%),
-     url(./images/banner-studio.jpg);
+    background: linear-gradient(to right,
+            rgba(25, 29, 34, 0.88) 0%,
+            rgba(25, 29, 34, 0.55) 45%,
+            rgba(25, 29, 34, 0.15) 75%,
+            rgba(25, 29, 34, 0.15) 100%),
+        url(./images/banner-studio.jpg);
     min-height: 100vh;
     background-size: cover;
     background-position: center;
@@ -82,22 +85,22 @@ header {
 }
 
 
-    .banner-text h1 {
-        display: block;
-        font-size: 30px;
-        line-height: 1.08;
-        margin: 16px 0 20px;
-        text-align: left;
-    }
+.banner-text h1 {
+    display: block;
+    font-size: 30px;
+    line-height: 1.08;
+    margin: 16px 0 20px;
+    text-align: left;
+}
 
 
 .main-logo {
     padding: 5px;
-    
+
     font-weight: bold;
     font-size: 20px;
     border: 2px solid #C8A26A;
-   
+
 }
 
 .color {
@@ -183,14 +186,12 @@ a {
 
 /* section 2 */
 
-.practice-section div {
-    /* width: 50%; */
-}
-.practice-section{
-   display: flex;
-   margin-top: 100px;
-   margin-bottom: 80px;
-   gap: 50px;
+
+.practice-section {
+    display: flex;
+    margin-top: 100px;
+    margin-bottom: 80px;
+    gap: 50px;
 }
 
 .practice-img {
@@ -198,7 +199,16 @@ a {
     color: white;
     position: relative;
 }
-.img-txt{
+
+.practice-btn {
+    padding: 14px 28px;
+    background-color: black;
+    color: white;
+    border: none;
+    width: 250px;
+}
+
+.img-txt {
     position: absolute;
     left: 0;
     right: 0;
@@ -206,36 +216,80 @@ a {
     padding: 10px 14px;
     background-color: black;
 }
-.practice-img img{
+
+.practice-img img {
     width: 100%;
     height: 100%;
     display: block;
     object-fit: cover;
 }
-.practice-grid{
+
+.practice-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    grid-template-rows:repeat(2, 1fr) ;
+    grid-template-rows: repeat(2, 1fr);
     gap: 30px;
 }
-.practice-content h2{
+
+.practice-content h2 {
     font-size: 50px;
 }
-.practice-content{
+
+.practice-content {
     display: flex;
     flex-direction: column;
     gap: 10px;
     justify-content: center;
 }
+
 /* another */
-.work-img{
+.work-img {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(2, 1fr);
 }
-.project-image img{
+
+.project-image img {
     width: 100%;
     height: 100%;
     display: block;
     object-fit: cover;
+}
+
+@media screen and (max-width: 992px) and (min-width: 576px) {
+
+    .logo {
+        display: flex;
+        flex-direction: column;
+        line-height: 45px;
+    }
+
+    .banner-text h1 {
+        font-size: 4em;
+    }
+
+    .bttn {
+        margin-top: 10px;
+
+    }
+
+    .btn {
+        padding: 15px 40px;
+    }
+
+    .banner {
+        margin-top: 95px;
+    }
+
+    .btn2 {
+        padding: 15px 40px;
+    }
+
+    .practice-section {
+        display: flex;
+        flex-direction: column;
+    }
+    .practice-btn{
+        margin-top: 30px;
+    }
 }
