@@ -177,13 +177,46 @@ a {
 /* section 2 */
 
 .practice-section div {
-    width: 50%;
+    /* width: 50%; */
+}
+.practice-section{
+   display: flex;
+   margin-top: 100px;
+   margin-bottom: 80px;
+   gap: 50px;
 }
 
 .practice-img {
     background-color: black;
     color: white;
+    position: relative;
+}
+.img-txt{
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 10px 14px;
+    background-color: black;
+}
+.practice-img img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+.practice-grid{
     display: grid;
-    grid-template-columns: (2, 1fr);
-    grid-template-rows: (2, 1fr);
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows:repeat(2, 1fr) ;
+    gap: 30px;
+}
+.practice-content h2{
+    font-size: 50px;
+}
+.practice-content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
 }
