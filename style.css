@@ -280,6 +280,120 @@ a {
     object-fit: cover;
     display: block;
 }
+/* 03 - Disciplines Section */
+.disciplines {
+    background-color: #faf9f6;
+    padding: 80px 0;
+}
+
+.disciplines-layout {
+    display: flex;
+    gap: 50px;
+    align-items: stretch;
+}
+
+/* Left Side */
+.disciplines-left {
+    flex: 1;
+}
+
+.small-label {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.disciplines-heading {
+    font-size: 40px;
+    line-height: 1.15;
+    color: #191D22;
+    border-left: 3px solid #C8A26A;
+    padding-left: 16px;
+    margin-bottom: 18px;
+}
+
+.disciplines-desc {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+    max-width: 500px;
+}
+
+/* 4 Stacked White Cards */
+.disciplines-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.d-card {
+    background-color: #ffffff;
+    padding: 20px;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.d-num {
+    background-color: #C8A26A;
+    color: #191D22;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 6px 8px;
+    border-radius: 2px;
+}
+
+.d-card h3 {
+    font-size: 16px;
+    color: #191D22;
+    margin-bottom: 6px;
+}
+
+.d-card p {
+    font-size: 13px;
+    color: #666666;
+    line-height: 1.5;
+}
+
+/* Right Side Image & Floating Badge */
+.disciplines-right {
+    flex: 1;
+    position: relative;
+}
+
+.disciplines-right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.exp-badge {
+    position: absolute;
+    bottom: -24px;
+    left: -30px;
+    background-color: #14171a;
+    color: white;
+    padding: 24px 30px;
+    border-left: 4px solid #C8A26A;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.exp-badge h3 {
+    color: #C8A26A;
+    font-size: 38px;
+    line-height: 1;
+    margin-bottom: 6px;
+}
+
+.exp-badge p {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #e0e0e0;
+}
 
 
 
